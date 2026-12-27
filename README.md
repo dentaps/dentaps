@@ -79,4 +79,4 @@ I ride motorcycles, do strength training, and play first-person shooters and rol
 ## Reach me
 
 [panggalih.denta@gmail.com](mailto:panggalih.denta@gmail.com) or [LinkedIn](https://linkedin.com/in/panggalih-sako-denta).\
-Visit my Portfolio site: [denta-ps-dev](https://denta-ps.dev)
+Visit my Portfolio site: [denta-ps.dev](https://denta-ps.dev)
